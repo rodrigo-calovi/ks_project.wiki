@@ -2,8 +2,12 @@
 # Teste simulador
 Este é o resultado da simulação do nosso program.hex o qual demonstra a utilização de todas das operações (add, sub, and, or, load, store, move, branch, bneg, halt, nop)
 
-O programa utilizado no teste esta em [program.asm](https://github.com/rodrigo-calovi/ks_project/blob/master/TESTE_SIMULACAO/program.asm) . 
+# O programa utilizado no teste esta em [program.asm](https://github.com/rodrigo-calovi/ks_project/blob/master/TESTE_SIMULACAO/program.asm) . 
 
+# Programa teste rodado no simulador:
+![program.png](https://github.com/rodrigo-calovi/ks_project/blob/master/TESTE_SIMULACAO/program.png)
+
+# Simulação:
 ![simlacao_rogram.png](https://github.com/rodrigo-calovi/ks_project/blob/master/TESTE_SIMULACAO/simulacao_program.png)
 
 
